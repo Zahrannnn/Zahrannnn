@@ -23,8 +23,13 @@ A home nursing marketplace in Egypt. The backend finds nearby nurses with geospa
 **OZ Uniform Store** · [Next.js storefront](https://github.com/Zahrannnn/oz-storefront) · [.NET API](https://github.com/Zahrannnn/oz-backend)<br>
 An Arabic storefront with a right-to-left layout. The API handles shipping through Bosta and runs background jobs with Hangfire.
 
-**[AI Job Searcher](https://github.com/Zahrannnn/ai-job-searcher)** · Claude Code<br>
-A workflow that compares job requirements with a candidate’s experience, then drafts and reviews a tailored CV and cover letter.
+## How I work with AI agents
+
+**[dev-workflow](https://github.com/Zahrannnn/dev-workflow) · Claude Code and ZCode**<br>
+I start each task with a spec and test cases. A coding agent writes tests first, then implements the change. A separate review starts with a fresh context. I check the diff and CI results before approving a merge. One Markdown file tracks each task from planning through review.
+
+**[AI Job Searcher](https://github.com/Zahrannnn/ai-job-searcher) · Claude Code**<br>
+The workflow compares a job posting with a candidate’s experience. Separate drafting and review steps produce a tailored CV and cover letter, then the candidate can practice interview questions.
 
 ## More work
 
