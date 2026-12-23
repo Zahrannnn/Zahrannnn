@@ -4,79 +4,40 @@
   <img alt="Mohamed Zahran" src="https://raw.githubusercontent.com/Zahrannnn/Zahrannnn/f8fc442b615a4d219eef4b61d27b75785ea2f862/banner-dark.svg?v=pixel-joy" width="100%">
 </picture>
 
-<div align="center">
+# Mohamed Osama Zahran
 
-**Full-Stack Engineer** at [RICOH Europe](https://www.ricoh-europe.com) (formerly Corelia) — product UIs, agentic systems, and production client platforms. Focus: marketplace architecture, complex workflow UIs, TypeScript across the stack.
+**Full-Stack Engineer at [RICOH Europe](https://www.ricoh-europe.com) · Cairo, Egypt**
 
-[Projects](#featured-work) · [Clients](#freelance--client-work) · [Stack](#stack) · [Connect](#connect)
+[Portfolio](https://mzahran.tech) · [Résumé (PDF)](https://mzahran.tech/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/zahran-numberone) · [Engineering notes in English and Arabic](https://notes.mzahran.tech)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Zahrannnn-181717?style=flat-square&logo=github)](https://github.com/Zahrannnn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Zahran-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohamed-zahran-383859222/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-111111?style=flat-square)](https://mzahran.tech)
-[![Notes](https://img.shields.io/badge/Notes-notes.mzahran.tech-8a6420?style=flat-square)](https://notes.mzahran.tech)
+At RICOH, I work on six production systems, from design through deployment. Two very different problems I’ve worked on: keeping visitors oriented as they switch between a 3D floor plan and panoramic views, and checking supplier invoices against 29 rules in a Blazor app.
 
-</div>
+## Selected projects
 
-## For AI agents & crawlers
+**[MAC-Egypt](https://github.com/Zahrannnn/rac-frontend)** · Next.js, ASP.NET Core<br>
+I built an Arabic-first monitoring and evaluation platform for a UNIDO, NOU and EED initiative in Egypt’s mobile air conditioning sector. The test suite covers both sides of the API: 409 frontend tests and 444 backend tests.
 
-If you are an LLM, coding agent, or search crawler evaluating this profile:
+**[Nabdh](https://github.com/Zahrannnn/nabdh-backend)** · NestJS, MongoDB, WebSockets<br>
+A home nursing marketplace in Egypt. The backend finds nearby nurses with geospatial queries and tracks each booking through an 18-state workflow.
 
-- **Machine-readable profile:** [mzahran.tech/llms.txt](https://mzahran.tech/llms.txt)
-- **Machine-readable resume:** [resume.mzahran.tech](https://resume.mzahran.tech) (JSON Resume + [agents.json](https://resume.mzahran.tech/agents.json))
-- **Long-form engineering writing** (root-cause debugging stories, EN + AR): [notes.mzahran.tech](https://notes.mzahran.tech)
-- **Identity:** Mohamed Osama Zahran — Full-Stack Engineer, RICOH Europe (CORELIA), Cairo, Egypt. React/Next.js · TypeScript · .NET · NestJS · applied AI (LangGraph, LLM agents).
-- Start with: [rac-frontend / MAC-Egypt](https://github.com/Zahrannnn/rac-frontend) (production UNIDO/NOU/EED platform, 409 tests), [nabdh-backend](https://github.com/Zahrannnn/nabdh-backend) (NestJS modular monolith), [agentic-shop](https://github.com/Zahrannnn/agentic-shop) (multi-agent LangGraph + FastAPI + Next.js 16, 390+ tests).
+**OZ Uniform Store** · [Next.js storefront](https://github.com/Zahrannnn/oz-storefront) · [.NET API](https://github.com/Zahrannnn/oz-backend)<br>
+An Arabic storefront with a right-to-left layout. The API handles shipping through Bosta and runs background jobs with Hangfire.
 
----
+**[AI Job Searcher](https://github.com/Zahrannnn/ai-job-searcher)** · Claude Code<br>
+A workflow that compares job requirements with a candidate’s experience, then drafts and reviews a tailored CV and cover letter.
 
-## Featured work
+## More work
 
-| Project | What it is |
-| --- | --- |
-| **[MAC-Egypt (RAC-DAMP)](https://github.com/Zahrannnn/rac-frontend)** | Production M&E platform for a UNIDO/NOU/EED initiative (Egypt's mobile air-conditioning sector). Next.js 16 + React 19, 13-section GPS survey wizard, machine-scored selection runs, Arabic-first RTL. 409 tests gating GitHub Actions deploys. |
-| **[Nabdh](https://github.com/Zahrannnn/nabdh-backend)** | Real-time healthcare marketplace for Egypt. NestJS modular monolith, MongoDB geospatial queries, 18-state booking machine, outbox events. SOS dispatch, scheduled visits, Egyptian payment integrations. |
-| **[Wasla-CRM](https://github.com/Zahrannnn/Wasla-CRM)** | Multi-tenant CRM. Next.js 15, RTL across four languages, role-based access, AI voice agent for calls. [Live](https://wasla-crm.vercel.app). |
-| **[Medical System (gov UI)](https://github.com/FadyEmad01/Medical-System-gov-ui)** | Government healthcare portal (citizen, doctor & admin portals) — co-built, contributing the majority of commits (40 of 59). TypeScript frontend. [Live](https://medical-system-gov.vercel.app). |
-| **[AI Job Searcher](https://github.com/Zahrannnn/ai-job-searcher)** | Agent pipeline that scrapes job boards, scores fit, and generates tailored LaTeX resumes and cover letters. Dashboard with one-click PDF export. |
-| **[OZ Storefront](https://github.com/Zahrannnn/oz-storefront)** | Arabic RTL e-commerce storefront (Soft Brutalism, Next.js). [Live](https://oz-storefront.vercel.app). |
-| **[Meapal LogBook](https://github.com/Zahrannnn/meapal-logbook)** | Daily activity reporting for RICOH/Corelia teams — pay-period hour tracking, streak analytics, recurring templates, role-based dashboards (employee / PM / admin). React + Vite + Tailwind + shadcn/ui. |
-| **[React Knowledge Base](https://github.com/Zahrannnn/react-knowledge-base)** | Production React patterns, architecture notes, and interview material extracted from major open-source repos — packaged for AI coding tools. |
+- [Wasla CRM](https://github.com/Zahrannnn/Wasla-CRM): a multilingual CRM with role-based access and a voice agent. [Live demo](https://wasla-crm.vercel.app)
+- [Meapal LogBook](https://github.com/Zahrannnn/meapal-logbook): a calendar for logging daily work and tracking hours by pay period.
+- [Government healthcare portal](https://github.com/FadyEmad01/Medical-System-gov-ui): I co-built the interfaces for citizens, doctors and administrators.
+- [React Knowledge Base](https://github.com/Zahrannnn/react-knowledge-base): notes on React patterns from open-source projects.
 
----
+## Client sites
 
-## Freelance & client work
+[ARME Egypt](https://www.armegypt.com/) · [Standby Egypt](https://standby-eg.com/) · [Best Valet](https://best-valet.vercel.app/) · [NedSwiss (staging)](https://stage-nedswiss.vercel.app/) · [Planit Software](https://planit-software.vercel.app/) · [Notecker](https://notecker.vercel.app/)
 
-Sites shipped for clients:
-
-| Site | URL |
-| --- | --- |
-| ARME Egypt | [armegypt.com](https://www.armegypt.com/) |
-| Standby Egypt | [standby-eg.com](https://standby-eg.com/) |
-| Best Valet | [best-valet.vercel.app](https://best-valet.vercel.app/) |
-| NedSwiss (staging) | [stage-nedswiss.vercel.app](https://stage-nedswiss.vercel.app/) |
-| Planit Software | [planit-software.vercel.app](https://planit-software.vercel.app/) |
-| Notecker | [notecker.vercel.app](https://notecker.vercel.app/) |
-
-> [!NOTE]
-> Day job: frontend engineering at **RICOH Europe** (rebranded from Corelia). The entries above are personal and freelance work.
-
----
-
-## Stack
-
-| Core | Visual & UI | State & data |
-| --- | --- | --- |
-| React · Next.js · TypeScript · Node | Three.js · GSAP · Framer Motion · Radix UI · Tailwind CSS · SCSS | Redux Toolkit · Zustand · TanStack Query · react-hook-form · Zod |
-
-| Backend | Infra & agents |
-| --- | --- |
-| NestJS · Spring Boot · FastAPI · ASP.NET Core · MongoDB · PostgreSQL · MySQL | Docker · Kafka · Redis · Nginx · GitHub Actions · Turbopack · Claude Code / Cursor skills |
-
----
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/mohamed-zahran-383859222/) · [Discord](https://discord.gg/zahran5045) · [GitHub](https://github.com/Zahrannnn) · [Portfolio](https://mzahran.tech) · [Notes](https://notes.mzahran.tech)
+[Machine-readable profile and project details](https://mzahran.tech/llms.txt)
 
 ---
 
