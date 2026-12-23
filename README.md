@@ -33,6 +33,9 @@ The workflow compares a job posting with a candidate’s experience. Separate dr
 
 ## More work
 
+**Pyramidz · Node.js, Express, MySQL** (client system, source private)<br>
+Backend for a residential compound’s owners app. Residents register with a phone number and a one-time password, and their identity is verified against the compound’s Odoo ERP. The API manages unit installments and payments, and provisions gate access through a job queue that talks to the compound’s BioStar 2 access-control system.
+
 - [Wasla CRM](https://github.com/Zahrannnn/Wasla-CRM): a multilingual CRM with role-based access and a voice agent. [Live demo](https://wasla-crm.vercel.app)
 - [Meapal LogBook](https://github.com/Zahrannnn/meapal-logbook): a calendar for logging daily work and tracking hours by pay period.
 - [Government healthcare portal](https://github.com/FadyEmad01/Medical-System-gov-ui): I co-built the interfaces for citizens, doctors and administrators.
